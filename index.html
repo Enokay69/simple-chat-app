@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat App</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+       <div class="person-selector">
+        <button class="button person-selector-button active-person" id="james-selector">James</button>
+        <button class="button person-selector-button " id="tricia-selector">Tricia</button>
+       </div>
+       <div class="chat-container">
+        <h2 class="chat-header"> James chatting...</h2>
+
+        <div class="chat-messages">
+            <div class="messages blue-bg">
+                <div class="message-sender">James</div>
+                <div class="message-text">Hey Tricia, what's popping?</div>
+                <div class="message-timestamp">03:05 AM</div>
+            </div>
+            <div class="message gray-bg">
+                <div class="message-sender">Tricia</div>
+                <div class="message-text"> 
+                    Just watching Sir Mark's Web Programming videos on youtube, 
+                    how bout you?</div>
+                <div class="message-timestamp">03:10 AM</div>
+            </div>
+        </div>
+
+        <form class="chat-input-form">
+            <input type="text" class="chat-input" required placeholder=" Type here, James..."/>
+            <button type="submit" class="button send-button">Send</button>
+        </form>
+         <button class="button clear-chat-button">Clear Chat</button>
+       </div>
+
+       <script src="app.js"></script>
+</body>
+</html>
